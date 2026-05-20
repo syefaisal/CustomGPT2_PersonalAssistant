@@ -21,7 +21,6 @@ https://drive.google.com/file/d/1QXiratTSqU68afmjTBDXIA3hZIrrVqNW/view?usp=shari
 ## Architecture Overview
 
 ### GPT-2 Model Structure
-![Transformer Architecture](img/tranformer.png)
 
 ```
 Input Text
