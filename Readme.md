@@ -174,67 +174,12 @@ Pre-trained GPT-2 Medium (355M)
 
 | Parameter | GPT-2 Small | **GPT-2 Medium (used)** | GPT-2 Large | GPT-2 XL |
 |---|---|---|---|---|
-<<<<<<< HEAD
-| GPT-2 Small | 124M | 768 | 12 | 12 |
-| GPT-2 Medium | 355M | 1,024 | 24 | 16 |
-| GPT-2 Large | 774M | 1,280 | 36 | 20 |
-| GPT-2 XL | 1,558M | 1,600 | 48 | 25 |
-
-The classifier is trained on the **GPT-2 Small (124M)** variant.
-
----
-
-## Quick Start
-
-### 1. Clone the Repository
-```bash
-git clone https://github.com/your-username/CustomGPT2_SpamClassifier.git
-cd CustomGPT2_SpamClassifier
-```
-
-### 2. Create and Activate a Virtual Environment
-```bash
-python3 -m venv venv
-source venv/bin/activate        # macOS / Linux
-# venv\Scripts\activate         # Windows
-```
-
-### 3. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Download the Fine-Tuned Weights
-Download `review_classifier_llm_finetuned_Nov_01.pth` from [my personal Google Drive](https://drive.google.com/file/d/164s6lTnNNZmfsIxnsYZf_qRwZ6GecUl_/view?usp=drive_link) and place it in the project root.
-
-### Run the Classifier
-```python
-from spam_classifier_module import classify_review_response
-
-spam_example = (
-    "You are a winner you have been specially "
-    "selected to receive $1000 cash or a $2000 award."
-)
-
-legit_example = (
-    "Hey, just wanted to check if we're still on "
-    "for dinner tonight? Let me know!"
-)
-
-print(classify_review_response(spam_example))   # → spam
-print(classify_review_response(legit_example))  # → not spam
-```
-
-### Notebook Demo
-Open `spam_classifier_llm.ipynb` for an interactive walkthrough of loading the model and running live classifications.
-=======
 | Parameters | 124M | **355M** | 774M | 1558M |
 | Layers | 12 | **24** | 36 | 48 |
 | Attention Heads | 12 | **16** | 20 | 25 |
 | Embedding Dim | 768 | **1,024** | 1,280 | 1,600 |
 | Context Length | 1,024 | **1,024** | 1,024 | 1,024 |
 | Vocabulary Size | 50,257 | **50,257** | 50,257 | 50,257 |
->>>>>>> 4941312 (first commit)
 
 ---
 
